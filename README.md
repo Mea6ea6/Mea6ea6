@@ -25,7 +25,7 @@ I like calm, readable interfaces and small tools that do one thing well.
 |---|---|---|
 | 🎤 | [**Lectern**](https://github.com/Mea6ea6/Lectern) · [open](https://lectern-wheat.vercel.app) | Offline file viewer for classroom screens: presentations, PDF, documents, video from a flash drive. |
 | 🎁 | [**Wishlist**](https://github.com/Mea6ea6/wishlist) · [open](https://mea6ea6.github.io/wishlist/) | Tiny wishlist site with anonymous gift booking, glass look in black and white. |
-| 🌊 | [**SoulFlow**](https://github.com/Mea6ea6/soulflow) | Local-first, client-side encrypted workspace for psychologists. React, TypeScript, Vite. |
+| 🌊 | [**SoulFlow**](https://github.com/Mea6ea6/soulflow) · [open](https://soulflow-six.vercel.app) | Local-first, client-side encrypted workspace for psychologists. React, TypeScript, Vite. |
 | 🗂️ | [**Portfolio**](https://github.com/Mea6ea6/portfolio) · [open](https://portfolio-sigma-liart-35.vercel.app/) | My frontend developer portfolio. |
 | 🛍️ | [**VIPAWN**](https://github.com/Mea6ea6/vipawn) · [**EXPI**](https://github.com/Mea6ea6/expi) · [**AppleSoldOut**](https://github.com/Mea6ea6/apple-sold-out) | Multi-page layouts with catalog, cart, popups and sliders. |
 | 🪙 | [**crypto-\***](https://github.com/Mea6ea6?tab=repositories&q=crypto-) | Eleven landing-page layout mockups (educational). |
